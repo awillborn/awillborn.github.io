@@ -497,9 +497,9 @@ header[role="banner"].landing .landing-note a { white-space: normal; }
   header[role="banner"].landing .container { width: 58%; }
 }
 
-/* ---------- Typeface: Cardo ---------- */
+/* ---------- Typeface: Source Sans 3 (regular weight) ---------- */
 body, h1, h2, h3, h4 {
-  font-family: "Cardo", "Iowan Old Style", Georgia, serif; }
+  font-family: "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif; }
 body { color: #5f5f68; }
 h1, h2, h3, h4,
 .container p, .container ul,
