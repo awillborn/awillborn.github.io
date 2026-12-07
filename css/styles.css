@@ -341,3 +341,158 @@ footer.container p {
     margin-bottom: .7rem;
   }
 }
+/* ---------- Multi-page additions (2026) ---------- */
+
+header[role="banner"] h1 a {
+  color: inherit;
+  border-bottom: none; }
+
+header[role="banner"] p.tagline {
+  margin-top: -40px;
+  margin-bottom: 40px; }
+
+nav.site-nav {
+  position: relative;
+  z-index: 10;
+  font-size: 1rem;
+  font-weight: 300; }
+nav.site-nav a {
+  margin-right: 1.75em; }
+nav.site-nav a.current {
+  color: #06061d;
+  border-color: transparent; }
+
+/* Shorter banner on inner pages */
+header[role="banner"].compact .container {
+  margin-top: 110px;
+  margin-bottom: 70px; }
+header[role="banner"].compact h1 {
+  font-size: 2rem;
+  margin-bottom: 25px; }
+
+/* Landing page */
+.landing-note {
+  font-size: 1.125rem;
+  font-weight: 300; }
+.landing-note em { color: #06061d; font-style: italic; }
+
+/* Translations */
+.work {
+  overflow: hidden;
+  margin-bottom: 70px; }
+.work .cover {
+  float: left;
+  width: 180px;
+  margin: 0 40px 20px 0;
+  box-shadow: 0 10px 30px -12px rgba(6, 6, 29, 0.45); }
+.work .cover-placeholder {
+  float: left;
+  width: 180px;
+  height: 270px;
+  margin: 0 40px 20px 0;
+  border: 1px dashed #b9b9c0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.8rem;
+  padding: 1em; }
+.work h3 {
+  margin-bottom: 4px;
+  font-size: 1.5rem;
+  color: #06061d; }
+.work .byline {
+  margin-bottom: 18px;
+  font-style: italic; }
+.work .details {
+  margin-top: 18px;
+  font-size: 0.875rem !important; }
+.work .details span { float: none; }
+.work .buy a { margin-right: 1.25em; }
+.container .work p + p { margin-top: 12px; }
+.placeholder-text { color: #b0603f; }
+
+/* Bio */
+.bio p + p { margin-top: 16px; }
+.bio p { font-size: 1rem !important; }
+
+@media screen and (max-width: 600px) {
+  header[role="banner"].compact .container { margin: 70px auto 45px; }
+  nav.site-nav a { display: inline-block; margin: 0 1.1em 0.4em 0; }
+  .work .cover, .work .cover-placeholder {
+    float: none;
+    width: 160px;
+    margin: 0 0 25px 0; }
+  .work .cover-placeholder { height: 240px; }
+}
+
+nav.site-nav {
+  opacity: 0;
+  -webkit-animation: fadein 0.6s 1.2s 1 forwards ease-in-out;
+  animation: fadein 0.6s 1.2s 1 forwards ease-in-out; }
+.work .work-text { overflow: hidden; }
+.projects > p { overflow: hidden; }
+@media screen and (max-width: 600px) {
+  .work .details { font-size: 0.75rem !important; }
+}
+@media screen and (max-width: 600px) {
+  header[role="banner"] h1 { font-size: 2.1rem; }
+  header[role="banner"].compact h1 { font-size: 1.7rem; }
+}
+
+/* Shimmer canvas fills the whole banner */
+header[role="banner"] #my-canvas {
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0.75; }
+.work .cover-link { border-bottom: none; }
+.work .cover { display: block; height: auto; }
+
+/* Translations: consistent two-column entries */
+.work {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  column-gap: 40px;
+  overflow: visible; }
+.work .cover { float: none; margin: 0; width: 180px; }
+.work .work-text { overflow: visible; }
+.work h3 {
+  font-size: 1.3rem;
+  margin-bottom: 2px; }
+.container p.kind {
+  font-size: 0.7rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  margin-bottom: 6px; }
+@media screen and (max-width: 600px) {
+  .work { grid-template-columns: 1fr; }
+  .work .work-side:empty { display: none; }
+  .work .cover { width: 160px; margin-bottom: 25px; }
+}
+
+/* Landing page: the shimmer fills the whole screen */
+header[role="banner"].landing {
+  min-height: 100vh;
+  display: flex;
+  align-items: center; }
+header[role="banner"].landing .container {
+  margin-top: 60px;
+  margin-bottom: 60px; }
+header[role="banner"].landing .landing-note {
+  position: relative;
+  z-index: 10;
+  margin-top: 70px;
+  font-size: 1.0625rem;
+  opacity: 0;
+  -webkit-animation: fadein 0.6s 1.4s 1 forwards ease-in-out;
+  animation: fadein 0.6s 1.4s 1 forwards ease-in-out; }
+header[role="banner"].landing .landing-note a { white-space: normal; }
+@media screen and (max-width: 600px) {
+  header[role="banner"].landing .container { margin: 40px auto; }
+  header[role="banner"].landing .landing-note { margin-top: 45px; font-size: 0.95rem; }
+}
+@media screen and (min-width: 1001px) {
+  header[role="banner"].landing .container { width: 58%; }
+}
