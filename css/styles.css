@@ -497,22 +497,26 @@ header[role="banner"].landing .landing-note a { white-space: normal; }
   header[role="banner"].landing .container { width: 58%; }
 }
 
-/* ---------- Typeface: Source Sans 3 (regular weight) ---------- */
+/* ---------- Typeface: Poppins Light ---------- */
 body, h1, h2, h3, h4 {
-  font-family: "Source Sans 3", "Helvetica Neue", Helvetica, Arial, sans-serif; }
-body { color: #5f5f68; }
+  font-family: "Poppins", "Helvetica Neue", Helvetica, Arial, sans-serif; }
+body { color: #55555e; }
 h1, h2, h3, h4,
 .container p, .container ul,
 nav.site-nav,
-header[role="banner"] p { font-weight: 400; }
-.container p, .container ul { font-size: 1.0625rem; }
-nav.site-nav { font-size: 1.0625rem; }
-header[role="banner"] p { font-size: 1.1875rem; }
-.bio p { font-size: 1.125rem !important; }
-.work .details { font-size: 0.95rem !important; }
+header[role="banner"] p { font-weight: 300; }
+.container p, .container ul { font-size: 1rem; }
+nav.site-nav { font-size: 1rem; }
+header[role="banner"] p { font-size: 1.125rem; }
+.bio p { font-size: 1.0625rem !important; }
+.work .details { font-size: 0.875rem !important; }
 .container p.kind { font-size: 0.75rem; }
 @media screen and (max-width: 600px) {
   .container p { font-size: 1rem; }
   .work .details { font-size: 0.875rem !important; }
 }
 .container p { line-height: 1.6; }
+@media screen and (max-width: 600px) {
+  nav.site-nav { font-size: 0.9375rem; }
+  nav.site-nav a { margin-right: 0.85em; }
+}
